@@ -113,13 +113,13 @@ services:
       dockerfile: backend/Dockerfile
     volumes:
       - /path/to/your/comics:/comics
-      - /path/to/your/config:/config
+      - /path/to/your/data:/data
     ports:
       - 4001:8080
     environment:
       - BACKEND_ENV=production
       - COMIC_VAULT_DB=sqlite        # or 'postgres'
-      - COMIC_VAULT_PATH_DB=/config/comicvault.db
+      - COMIC_VAULT_PATH_DB=/data/comicvault.db
       - COMIC_VAULT_URL_DB=jdbc:postgresql://host:5432/comicvault
       - COMIC_VAULT_USER_DB=comicvault_user
       - COMIC_VAULT_PASSWORD_DB=your_password
