@@ -1,5 +1,3 @@
-# Installation Guide
-
 Welcome to **ComicVault**, your personal open-source comic library manager.  
 This guide explains how to install and run ComicVault in two different ways:
 
