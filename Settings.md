@@ -65,6 +65,37 @@ ComicVault integrates with **JDownloader** to manage these downloads efficiently
    Define the output directory where JDownloader saves completed downloads.  
    This path must match your **ComicVault library root** (from JDownloader’s perspective) so that ComicVault can automatically import the comics once downloaded.
 
+
+### 🐳 Docker Integration Example
+
+When using ComicVault together with **JDownloader** (for alternative download management), you need to configure proper **volume mappings** between both containers.
+
+This setup allows ComicVault to:
+- Drop `.crawljob` files into JDownloader’s *folderwatch* directory  
+- Detect completed downloads in the library’s root folder for automatic import
+
+```yaml
+services:
+  getcomics_backend:
+    container_name: comicVault-backend
+    image: javierramirezleiva/comicvault
+    volumes:
+      - /path/to/comics:/comics
+      - /path/to/jdownloader/config/folderwatch:/crawljobs
+
+  jdownloader:
+    image: jlesage/jdownloader-2
+    volumes:
+      - /path/to/jdownloader/config:/config
+      - /path/to/comics:/output
+```
+
+This setup allows ComicVault to:
+- Drop `.crawljob` files into JDownloader’s *folderwatch* directory  
+- Detect completed downloads in the library’s root folder for automatic import
+
+> With this configuration, inside ComicVault the **JDownloader output path** to use is `/output`
+
 ### Disclaimer
 
 > ⚠️ **Note:** ComicVault only **adds jobs** to the JDownloader queue and **tracks download progress** when possible.  
