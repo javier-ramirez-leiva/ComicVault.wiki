@@ -114,7 +114,7 @@ services:
       # Mandatory volume
       - /path/to/your/data:/data
       # Useful for JDownloader integration
-      - /path/to/your/JDownloader/folderwatch:/crawljobs
+      - /path/to/jdownloader/config/folderwatch:/crawljobs
     ports:
       - 4001:8080
     environment:
