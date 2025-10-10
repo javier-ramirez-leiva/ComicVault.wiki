@@ -76,9 +76,8 @@ This setup allows ComicVault to:
 
 ```yaml
 services:
-  getcomics_backend:
-    container_name: comicVault-backend
-    image: javierramirezleiva/comicvault
+  comicvault-backend:
+    container_name: comicvault-backend
     volumes:
       - /path/to/comics:/comics
       - /path/to/jdownloader/config/folderwatch:/crawljobs
