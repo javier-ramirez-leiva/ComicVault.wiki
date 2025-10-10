@@ -104,8 +104,8 @@ If you prefer a containerized setup, ComicVault provides Dockerfiles that can be
 
 ```yaml
 services:
-  getcomics_backend:
-    container_name: comicVault-backend
+  comicvault-backend:
+    container_name: comicvault-backend
     build: 
       context: .
       dockerfile: backend/Dockerfile
@@ -131,8 +131,8 @@ services:
       - comicVault
     restart: unless-stopped
 
-  getcomics_frontend:
-    container_name: comicVault-frontend
+  comicvault-frontend:
+    container_name: comicvault-frontend
     build: 
       context: frontend
       dockerfile: Dockerfile
