@@ -22,8 +22,8 @@ You can also configure:
 
 ComicVault features a **modern, responsive web interface** optimized for **mobile, tablet, and desktop** devices.
 
-- The interface uses **infinite scrolling** instead of pagination — more comics load automatically as you reach the bottom of the page.
-- Ensure that the **page ratio** between your comic provider and ComicVault is set appropriately for your device type (mobile, tablet, or desktop) so that images display correctly.
+- The interface can merge multiple provider pages into a single view for better reading comfort.
+- Ensure that the **page ratio** between your comic provider and ComicVault is set appropriately for your device type (mobile, tablet, or desktop).
 
 ---
 
